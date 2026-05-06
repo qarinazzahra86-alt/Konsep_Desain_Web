@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowUp Beauty | Beranda</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">GlowUp Beauty</a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" href="about.html">Tentang Kami</a></li>
+          <li><a class="nav-link" href="products.html">Produk</a></li>
+          <li><a class="nav-link" href="reviews.html">Review</a></li>
+          <li><a class="nav-link" href="checkout.html">Checkout</a></li>
+          <li><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="profile-badge" id="profileBadge" href="login.html" aria-label="Buka profil"><i class="fa-solid fa-user"></i><span>Login</span></a>
+        <button class="icon-button" id="cartButton" aria-label="Buka keranjang"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button>
+        <button class="menu-button" id="menuButton" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-overlay" id="pageOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Keranjang belanja">
+    <div class="cart-header"><h2>Keranjang</h2><button class="icon-button" id="closeCartButton" aria-label="Tutup keranjang"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><span>Total</span><strong id="cartTotal">Rp 0</strong></div>
+    <button class="btn" id="checkoutButton">Lanjut Pembayaran</button>
+  </aside>
+  <div class="cart-message" id="cartMessage"></div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="hero-kicker">Premium Makeup Store</span>
+        <h1>Reveal Your Natural Glow</h1>
+        <p>GlowUp Beauty menghadirkan makeup pilihan dengan sentuhan elegant, soft, dan effortless untuk daily look kamu.</p>
+        <div class="hero-actions">
+          <a class="btn" href="products.html">Belanja Sekarang</a>
+          <a class="btn btn-outline" href="about.html">Tentang Kami</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="story-card">
+          <span class="eyebrow">GlowUp Story</span>
+          <h2>Beauty shopping, lebih rapi dan manis.</h2>
+          <p>Misi kami adalah membantu setiap wanita mengekspresikan dirinya tanpa batas — karena kecantikan sejati adalah tentang kepercayaan diri dan keberanian menjadi diri sendiri.</p>
+        </article>
+        <article class="story-card"><img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=900&q=80" alt="Meja makeup elegan"></article>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-title"><h2>Best Beauty Picks</h2><p>Pilihan favorit untuk tampilan fresh, soft, dan confident.</p></div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title"><h2>Featured Categories</h2><p>Pilih kategori sesuai beauty routine kamu.</p></div>
+        <div class="grid-4">
+          <a class="category-card" href="products.html"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Lip Collection</h3><p>Lipstick, serum, dan warna soft natural.</p></a>
+          <a class="category-card" href="products.html"><i class="fa-solid fa-face-smile"></i><h3>Face Makeup</h3><p>Foundation, cushion, powder, dan blush.</p></a>
+          <a class="category-card" href="products.html"><i class="fa-solid fa-eye"></i><h3>Eye Details</h3><p>Eyeshadow, mascara, dan brow pencil.</p></a>
+          <a class="category-card" href="products.html"><i class="fa-solid fa-star"></i><h3>Best Sellers</h3><p>Produk favorit dengan look yang mudah dipakai.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-title"><h2>Why Choose Us</h2></div>
+        <div class="grid-4">
+          <div class="card"><i class="fa-solid fa-certificate"></i><h3>Original Look</h3><p>Produk ditampilkan clean, jelas, dan terasa premium.</p></div>
+          <div class="card"><i class="fa-solid fa-gem"></i><h3>Elegant Style</h3><p>Nuansa rose gold memberi kesan soft luxury.</p></div>
+          <div class="card"><i class="fa-solid fa-tags"></i><h3>Clear Price</h3><p>Harga dan total belanja mudah dibaca.</p></div>
+          <div class="card"><i class="fa-solid fa-bolt"></i><h3>Quick Checkout</h3><p>Keranjang, pembayaran, dan struk dibuat praktis.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title"><h2>Beauty Tips</h2></div>
+        <div class="grid-3">
+          <article class="tip-card"><i class="fa-solid fa-droplet"></i><h3>Pilih Foundation</h3><p>Cocokkan foundation dengan undertone kulit agar hasil lebih natural.</p></article>
+          <article class="tip-card"><i class="fa-solid fa-heart"></i><h3>Lipstick Tahan Lama</h3><p>Gunakan lip balm tipis, blot dengan tisu, lalu aplikasikan ulang.</p></article>
+          <article class="tip-card"><i class="fa-solid fa-sun"></i><h3>Makeup Natural</h3><p>Mulai dari skincare, base ringan, blush, maskara, lalu lip tint.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid"><div><h3>GlowUp Beauty</h3><p>Temukan pesona terbaikmu dengan produk kecantikan berkualitas untuk penampilan yang lebih memukau.</p></div><div><h4>Quick Links</h4><a href="about.html">Tentang Kami</a><a href="products.html">Produk</a><a href="reviews.html">Review</a></div><div><h4>Contact</h4><p>hello@glowup.test</p><p><i class="fa-brands fa-instagram"></i> @glowupbeauty</p></div></div>
+    <div class="container footer-bottom"><p>© 2026 GlowUp Beauty. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

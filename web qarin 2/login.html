@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowUp Beauty | Login</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar"><div class="container navbar-inner"><a class="logo" href="index.html">GlowUp Beauty</a><nav aria-label="Navigasi utama"><ul class="nav-links" id="navLinks"><li><a class="nav-link" href="index.html">Beranda</a></li><li><a class="nav-link" href="about.html">Tentang Kami</a></li><li><a class="nav-link" href="products.html">Produk</a></li><li><a class="nav-link" href="reviews.html">Review</a></li><li><a class="nav-link" href="checkout.html">Checkout</a></li><li><a class="nav-link" href="login.html">Login</a></li></ul></nav><div class="nav-actions"><a class="profile-badge" id="profileBadge" href="login.html" aria-label="Buka profil"><i class="fa-solid fa-user"></i><span>Login</span></a><button class="icon-button" id="cartButton" aria-label="Buka keranjang"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button><button class="menu-button" id="menuButton" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button></div></div></header>
+  <div class="page-overlay" id="pageOverlay"></div><aside class="cart-sidebar" id="cartSidebar" aria-label="Keranjang belanja"><div class="cart-header"><h2>Keranjang</h2><button class="icon-button" id="closeCartButton" aria-label="Tutup keranjang"><i class="fa-solid fa-xmark"></i></button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><span>Total</span><strong id="cartTotal">Rp 0</strong></div><button class="btn" id="checkoutButton">Lanjut Pembayaran</button></aside><div class="cart-message" id="cartMessage"></div>
+
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">Member Profile</p><h1>Login & Beauty Profile</h1><p>Register dulu, lalu kamu otomatis login. Setelah itu profil bisa diedit kapan saja.</p></div></section>
+    <section class="section"><div class="container narrow-container">
+      <div class="auth-card checkout-card">
+        <div class="auth-tabs" aria-label="Pilihan akun"><button class="filter-button" data-auth-mode="register" type="button">Register</button><button class="filter-button" data-auth-mode="login" type="button">Login</button><button class="filter-button" data-auth-mode="edit" type="button">Edit Profil</button></div>
+
+        <form class="auth-panel" id="registerForm" data-auth-panel="register">
+          <div class="section-title"><h2>Register</h2><p>Buat profil beauty kamu. Setelah register, kamu langsung login.</p></div>
+          <div class="profile-preview"><img class="image-preview" id="profilePhotoPreview" alt="Preview foto profil"><div><p class="eyebrow">Profile Photo</p><p>Upload foto sekali, lalu bisa kamu ubah lagi di Edit Profil.</p></div></div>
+          <div class="form-grid"><div class="form-group"><label for="registerName">Nama</label><input class="form-control" id="registerName" type="text" required></div><div class="form-group"><label for="registerEmail">Gmail</label><input class="form-control" id="registerEmail" type="email" placeholder="nama@gmail.com" required></div><div class="form-group"><label for="registerInstagram">Instagram</label><input class="form-control" id="registerInstagram" type="text" placeholder="@username"></div><div class="form-group"><label for="profilePhoto">Foto Profil</label><input class="form-control" id="profilePhoto" type="file" accept="image/*"></div></div>
+          <button class="btn" type="submit">Register & Login</button>
+        </form>
+
+        <form class="auth-panel" id="loginForm" data-auth-panel="login">
+          <div class="section-title"><h2>Login</h2><p>Masuk pakai Gmail yang sudah kamu register.</p></div>
+          <div class="form-group"><label for="loginEmail">Gmail</label><input class="form-control" id="loginEmail" type="email" placeholder="nama@gmail.com" required></div>
+          <button class="btn" type="submit">Login</button>
+        </form>
+
+        <form class="auth-panel" id="editProfileForm" data-auth-panel="edit">
+          <div class="section-title"><h2>Edit Profil</h2><p>Ubah nama, Gmail, Instagram, atau foto profil kapan saja.</p></div>
+          <div class="form-grid"><div class="form-group"><label for="editName">Nama</label><input class="form-control" id="editName" type="text" required></div><div class="form-group"><label for="editEmail">Gmail</label><input class="form-control" id="editEmail" type="email" required></div><div class="form-group"><label for="editInstagram">Instagram</label><input class="form-control" id="editInstagram" type="text" placeholder="@username"></div><div class="form-group"><label for="editPhoto">Ganti Foto Profil</label><input class="form-control" id="editPhoto" type="file" accept="image/*"></div></div>
+          <div class="auth-actions"><button class="btn" type="submit">Simpan Edit Profil</button><button class="btn btn-outline" id="logoutButton" type="button">Logout</button></div>
+        </form>
+
+        <p id="loginMessage" class="form-message"></p>
+      </div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div><h3>GlowUp Beauty</h3><p>Temukan pesona terbaikmu dengan produk kecantikan berkualitas untuk penampilan yang lebih memukau.</p></div><div><h4>Quick Links</h4><a href="index.html">Beranda</a><a href="products.html">Produk</a><a href="reviews.html">Review</a></div><div><h4>Contact</h4><p>hello@glowup.test</p><p><i class="fa-brands fa-instagram"></i> @glowupbeauty</p></div></div><div class="container footer-bottom"><p>© 2026 GlowUp Beauty. All rights reserved.</p></div></footer>
+  <script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/auth.js"></script>
+</body>
+</html>

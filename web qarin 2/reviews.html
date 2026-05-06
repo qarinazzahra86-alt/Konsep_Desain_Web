@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowUp Beauty | Review</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar"><div class="container navbar-inner"><a class="logo" href="index.html">GlowUp Beauty</a><nav aria-label="Navigasi utama"><ul class="nav-links" id="navLinks"><li><a class="nav-link" href="index.html">Beranda</a></li><li><a class="nav-link" href="about.html">Tentang Kami</a></li><li><a class="nav-link" href="products.html">Produk</a></li><li><a class="nav-link" href="reviews.html">Review</a></li><li><a class="nav-link" href="checkout.html">Checkout</a></li><li><a class="nav-link" href="login.html">Login</a></li></ul></nav><div class="nav-actions"><a class="profile-badge" id="profileBadge" href="login.html" aria-label="Buka profil"><i class="fa-solid fa-user"></i><span>Login</span></a><button class="icon-button" id="cartButton" aria-label="Buka keranjang"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button><button class="menu-button" id="menuButton" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button></div></div></header>
+  <div class="page-overlay" id="pageOverlay"></div><aside class="cart-sidebar" id="cartSidebar" aria-label="Keranjang belanja"><div class="cart-header"><h2>Keranjang</h2><button class="icon-button" id="closeCartButton" aria-label="Tutup keranjang"><i class="fa-solid fa-xmark"></i></button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><span>Total</span><strong id="cartTotal">Rp 0</strong></div><button class="btn" id="checkoutButton">Lanjut Pembayaran</button></aside><div class="cart-message" id="cartMessage"></div>
+
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">Customer Stories</p><h1>Review Pelanggan</h1><p>Testimoni dibuat rapi, mudah dibaca, dan tersimpan di browser.</p></div></section>
+    <section class="section"><div class="container">
+      <div class="review-grid" id="reviewList"></div>
+      <form class="review-form" id="reviewForm">
+        <div class="section-title"><h2>Bagikan Pengalamanmu</h2><p>Login dulu agar review memakai profil kamu.</p></div>
+        <div class="form-grid review-input-grid">
+          <div class="form-group"><label for="reviewRating">Rating</label><select class="form-control" id="reviewRating"><option value="5">5 Bintang</option><option value="4">4 Bintang</option><option value="3">3 Bintang</option><option value="2">2 Bintang</option><option value="1">1 Bintang</option></select></div>
+          <div class="form-group full"><label for="reviewText">Isi Review</label><textarea class="form-control" id="reviewText" rows="5" required></textarea></div>
+        </div>
+        <button class="btn review-submit-button" type="submit">Kirim Review</button>
+        <p id="reviewMessage" class="form-message"></p>
+      </form>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div><h3>GlowUp Beauty</h3><p>Temukan pesona terbaikmu dengan produk kecantikan berkualitas untuk penampilan yang lebih memukau.</p></div><div><h4>Quick Links</h4><a href="index.html">Beranda</a><a href="about.html">Tentang Kami</a><a href="products.html">Produk</a></div><div><h4>Contact</h4><p>hello@glowup.test</p><p><i class="fa-brands fa-instagram"></i> @glowupbeauty</p></div></div><div class="container footer-bottom"><p>© 2026 GlowUp Beauty. All rights reserved.</p></div></footer>
+  <script src="js/products.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script><script src="js/auth.js"></script><script src="js/reviews.js"></script>
+</body>
+</html>
